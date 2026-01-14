@@ -1,0 +1,41 @@
+package Chapter15.hashmap;
+
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+public class MapDifference_03 {
+
+	public static void main(String[] args) {
+
+		// HashMap 객체 생성 및 데이터 추가
+		Map<String, String> hashMap = new HashMap<>();
+
+		hashMap.put("apple", "red");
+		hashMap.put("banana", "yellow");
+		hashMap.put("grape", "purple");
+		hashMap.put("orange", "orange");
+
+		// HashMap 출력(순서가 보장되지않음)
+		System.out.println("-----------HashMap 출력(순서 무작위)-----------------");
+		for (Map.Entry<String, String> entry : hashMap.entrySet()) {
+			System.out.println(entry.getKey() + " : " + entry.getValue());
+		}
+
+		// HashMap 객체 생성 및 데이터 추가
+		Map<String, String> linkhashMap = new LinkedHashMap<String, String>();
+
+		linkhashMap.put("apple", "red");
+		linkhashMap.put("banana", "yellow");
+		linkhashMap.put("grape", "purple");
+		linkhashMap.put("orange", "orange");
+
+		// HashMap 출력(순서가 보장됨)
+		System.out.println("-----------linkhashMap 출력(순서 보장)-----------------");
+		for (Map.Entry<String, String> entry : linkhashMap.entrySet()) {
+			System.out.println(entry.getKey() + " : " + entry.getValue());
+		}
+
+	}
+
+}
